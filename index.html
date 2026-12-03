@@ -196,6 +196,99 @@
                 </div>
               </div>
             </div>
+
+            <!-- Instagram Reels Views Dashboard -->
+            <div class="ig-card" id="ig-card">
+              <div class="ig-card__header">
+                <div class="ig-card__title-group">
+                  <svg class="ig-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                  </svg>
+                  <span class="ig-card__title">Instagram Reels</span>
+                  <span class="ig-card__badge">REELS</span>
+                </div>
+                <div class="ig-card__stats">
+                  <div class="ig-card__stat-pill">
+                    <span class="ig-card__stat-label">Views</span>
+                    <span class="ig-card__stat-val" id="ig-stat-total">213.8k</span>
+                  </div>
+                  <div class="ig-card__stat-pill ig-card__stat-pill--growth">
+                    <span class="ig-card__stat-label">Trend</span>
+                    <span class="ig-card__stat-val" id="ig-stat-growth">+19.6%</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Account Switcher -->
+              <div class="ig-card__accounts">
+                <div class="ig-card__account-tabs" id="ig-account-tabs" role="tablist" aria-label="Instagram accounts"></div>
+                <a id="ig-account-link" href="https://instagram.com/" target="_blank" rel="noopener noreferrer" class="ig-card__account-link" style="display:none"></a>
+              </div>
+
+              <!-- Interactive Chart Container -->
+              <div class="ig-card__chart-wrap" id="ig-chart-wrap">
+                <svg class="ig-card__svg" id="ig-svg" viewBox="0 0 500 160" preserveAspectRatio="none">
+                  <defs>
+                    <linearGradient id="ig-grad-primary" x1="0%" y1="0%" x2="0%" y2="100%">
+                      <stop offset="0%" stop-color="#f43f5e" stop-opacity="0.58"/>
+                      <stop offset="60%" stop-color="#fb923c" stop-opacity="0.22"/>
+                      <stop offset="100%" stop-color="#fb923c" stop-opacity="0.0"/>
+                    </linearGradient>
+                    <linearGradient id="ig-grad-secondary" x1="0%" y1="0%" x2="0%" y2="100%">
+                      <stop offset="0%" stop-color="#ffd300" stop-opacity="0.28"/>
+                      <stop offset="100%" stop-color="#ffd300" stop-opacity="0.0"/>
+                    </linearGradient>
+                    <linearGradient id="ig-stroke-primary" x1="0%" y1="0%" x2="100%" y2="0%">
+                      <stop offset="0%" stop-color="#f43f5e"/>
+                      <stop offset="55%" stop-color="#fb923c"/>
+                      <stop offset="100%" stop-color="#ffd300"/>
+                    </linearGradient>
+                  </defs>
+
+                  <g class="ig-card__grid">
+                    <line x1="45" y1="20" x2="490" y2="20" stroke-dasharray="3 3"/>
+                    <line x1="45" y1="65" x2="490" y2="65" stroke-dasharray="3 3"/>
+                    <line x1="45" y1="110" x2="490" y2="110" stroke-dasharray="3 3"/>
+                  </g>
+
+                  <g class="ig-card__y-labels" id="ig-y-labels">
+                    <text x="38" y="24" text-anchor="end">50k</text>
+                    <text x="38" y="69" text-anchor="end">25k</text>
+                    <text x="38" y="114" text-anchor="end">0</text>
+                  </g>
+
+                  <path id="ig-area-bg" class="ig-card__area-bg" fill="url(#ig-grad-secondary)" opacity="0.4"/>
+                  <path id="ig-line-bg" class="ig-card__line-bg" fill="none" stroke="rgba(255,211,0,0.45)" stroke-width="1.5" stroke-dasharray="4 4"/>
+
+                  <path id="ig-area-main" class="ig-card__area-main" fill="url(#ig-grad-primary)"/>
+                  <path id="ig-line-main" class="ig-card__line-main" fill="none" stroke="url(#ig-stroke-primary)" stroke-width="2.5" stroke-linecap="round"/>
+
+                  <line id="ig-guide-line" x1="0" y1="15" x2="0" y2="135" stroke="#ff4757" stroke-width="1.5" stroke-dasharray="3 3" opacity="0"/>
+                  <circle id="ig-guide-point" cx="0" cy="0" r="5" fill="#ffd300" stroke="#0e1424" stroke-width="2" opacity="0"/>
+                  <circle id="ig-guide-pulse" cx="0" cy="0" r="10" fill="none" stroke="#ffd300" stroke-width="1.5" opacity="0"/>
+                </svg>
+
+                <div class="ig-card__tooltip" id="ig-tooltip">
+                  <span class="ig-card__tooltip-marker"></span>
+                  <span class="ig-card__tooltip-text" id="ig-tooltip-text">Views: <strong>0</strong></span>
+                </div>
+
+                <div class="ig-card__x-labels" id="ig-x-labels"></div>
+              </div>
+
+              <!-- Filter Tabs Downside -->
+              <div class="ig-card__footer">
+                <span class="ig-card__range-label">Timeframe:</span>
+                <div class="ig-card__filters" role="tablist" aria-label="Instagram Reels analytics timeframe">
+                  <button type="button" class="ig-card__filter-btn" data-filter="day">Day</button>
+                  <button type="button" class="ig-card__filter-btn is-active" data-filter="weekly">Weekly</button>
+                  <button type="button" class="ig-card__filter-btn" data-filter="monthly">Monthly</button>
+                  <button type="button" class="ig-card__filter-btn" data-filter="quarterly">Quarterly</button>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </section>
