@@ -11,7 +11,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,700;0,800;1,400&display=swap"
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="/css/styles.css" />
@@ -23,52 +23,47 @@
     <div class="bg-spotlight" aria-hidden="true"></div>
     <div class="bg-aurora"    aria-hidden="true"></div>
 
-    <aside class="sidebar" aria-label="Primary navigation">
-      <div class="sidebar__avatar">
-        <img
-          class="avatar-img"
-          src="/profile-avatar.jpg"
-          alt="Shubham Sharma"
-          width="72"
-          height="72"
-          loading="eager"
-        />
+    <!-- Floating Glassmorphic Top Navigation -->
+    <header class="topbar" aria-label="Primary navigation">
+      <div class="topbar__inner">
+        <a href="#home" class="topbar__brand">
+          <img
+            class="topbar__avatar"
+            src="/profile-avatar.jpg"
+            alt="Shubham Sharma"
+            width="32"
+            height="32"
+            loading="eager"
+          />
+          <span class="topbar__name">Shubham</span>
+        </a>
+        <nav class="topbar__nav" aria-label="Sections">
+          <a href="#home" class="topbar__link is-active" data-nav="home">Home</a>
+          <a href="#about" class="topbar__link" data-nav="about">About</a>
+          <a href="#portfolio" class="topbar__link" data-nav="portfolio">Work</a>
+          <a href="#contact" class="topbar__link" data-nav="contact">Contact</a>
+        </nav>
+        <a href="#contact" class="topbar__cta">Let's talk</a>
       </div>
-      <p class="sidebar__name">Shubham</p>
-      <nav class="sidebar__nav">
-        <a href="#home" class="sidebar__link is-active" data-nav="home">Home</a>
-        <a href="#about" class="sidebar__link" data-nav="about">About</a>
-        <a href="#portfolio" class="sidebar__link" data-nav="portfolio">Work</a>
-        <a href="#contact" class="sidebar__link" data-nav="contact">Contact</a>
-      </nav>
-    </aside>
-
-    <aside class="rail" aria-label="Quick navigation">
-      <a href="#home" class="rail__btn" title="Home">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10.5L12 4l8 6.5V20a1 1 0 01-1 1h-5v-6H10v6H5a1 1 0 01-1-1v-9.5z" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
-      </a>
-      <a href="#about" class="rail__btn" title="About">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M6 20c1.5-4 4.5-6 6-6s4.5 2 6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
-      </a>
-      <a href="#portfolio" class="rail__btn" title="Portfolio">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="6" width="16" height="12" rx="1" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M4 10h16" stroke="currentColor" stroke-width="1.5"/></svg>
-      </a>
-      <a href="#contact" class="rail__btn" title="Contact">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v12H4V6z" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M4 7l8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
-      </a>
-    </aside>
+    </header>
 
     <main id="main" class="main">
       <section id="home" class="section section--hero" data-section="home">
         <div class="hero__grid">
           <div class="hero__copy">
-            <p class="hero__greeting" id="hero-greeting"></p>
+            <div class="hero__eyebrow">
+              <span class="hero__status-dot"></span>
+              <p class="hero__greeting" id="hero-greeting"></p>
+            </div>
             <h1 class="hero__title">
               <span id="hero-title-line"></span>
               <span class="hero__name" id="hero-name"></span>
             </h1>
             <p class="hero__role" id="hero-role"></p>
-            <a href="#about" class="btn btn--primary">More about me</a>
+            <div class="hero__actions">
+              <a href="#portfolio" class="btn btn--primary">View my work</a>
+              <a href="#about" class="btn btn--ghost">More about me</a>
+            </div>
             <div class="hero__social" id="hero-social"></div>
           </div>
           <div class="hero__visual">
@@ -82,7 +77,7 @@
                 <img
                   id="gh-contrib-img"
                   class="gh-contrib__graph"
-                  src="https://ghchart.rshah.org/ffd300/shubham2208-work"
+                  src="https://ghchart.rshah.org/d97706/shubham2208-work"
                   alt="GitHub contribution graph for shubham2208-work"
                   loading="lazy"
                   onerror="this.closest('.gh-contrib__graph-wrap').classList.add('gh-contrib__graph-wrap--error')"

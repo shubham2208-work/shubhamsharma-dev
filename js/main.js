@@ -72,7 +72,7 @@ function dentalVoiThumb() {
       <div class="voi-anim__layout">
         <div class="voi-anim__form">
           <div class="voi-anim__form-head">
-            <svg class="voi-anim__tooth" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C9 2 7 4 6.5 7 6 10 7 13 7.5 16 8 19 9 22 10.5 22 11 19 11.5 16 12 13 12.5 10 12 7 11 4 12 2z"/></svg>
+            <svg class="voi-anim__tooth" viewBox="0 0 24 24" fill="currentColor"><path d="M8 3c-2 0-3.5 1.5-3.5 4.2 0 2.6 1 4.8 1.5 7.3.5 2.5 1 6.5 2.2 6.5 1 0 1.6-2.5 2.4-4.5.4-.9 1.4-.9 1.8 0 .8 2 1.4 4.5 2.4 4.5 1.2 0 1.7-4 2.2-6.5.5-2.5 1.5-4.7 1.5-7.3C19.5 4.5 18 3 16 3c-1.4 0-2.4.7-4 .7S9.4 3 8 3z"/></svg>
             <span class="voi-anim__form-title">VOI</span>
           </div>
           <div class="voi-anim__field"><span class="voi-anim__field-label">Plan</span><span class="voi-anim__field-bar voi-anim__field-bar--1"></span><span class="voi-anim__field-check voi-anim__field-check--1">✓</span></div>
@@ -447,7 +447,6 @@ function init() {
   renderPortfolioGrid();
   renderContact();
   initVisitorGraph();
-  setupMobileNav();
   setupSmoothScroll();
   setupSectionReveal();
   setupNavHighlight();
