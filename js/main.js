@@ -13,8 +13,6 @@ import '../css/dates-anim.css';
 import '../css/pulsegym-anim.css';
 import '../css/visitor-graph.css';
 import { initVisitorGraph } from './visitor-graph.js';
-import '../css/ig-dashboard.css';
-import { initInstagramDashboard } from './ig-dashboard.js';
 
 const C = {
   ink: '#051F20',
@@ -449,7 +447,6 @@ function init() {
   renderPortfolioGrid();
   renderContact();
   initVisitorGraph();
-  initInstagramDashboard();
   setupMobileNav();
   setupSmoothScroll();
   setupSectionReveal();

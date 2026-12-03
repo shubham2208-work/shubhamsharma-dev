@@ -131,26 +131,3 @@ export const portfolioFilters = [
   { id: 'web', label: 'Web apps' },
   { id: 'tools', label: 'Tools' },
 ];
-
-/**
- * Edit these 2 Instagram accounts with your real handles, links, and Reel view counts.
- * The dashboard automatically sums them for the "All Accounts" view.
- */
-export const instagramAccounts = [
-  {
-    id: 'account-1',
-    handle: '@account_1',
-    url: 'https://instagram.com/',
-    totalViews: 124500,
-    growth: '+22.4%',
-    weekly: [12400, 15800, 14200, 19600, 22400, 18900, 21200],
-  },
-  {
-    id: 'account-2',
-    handle: '@account_2',
-    url: 'https://instagram.com/',
-    totalViews: 89300,
-    growth: '+16.8%',
-    weekly: [8900, 10200, 11500, 13400, 15200, 14100, 16000],
-  },
-];
